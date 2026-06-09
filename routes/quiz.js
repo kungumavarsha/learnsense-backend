@@ -15,7 +15,7 @@ router.post('/submit', async (req, res) => {
     const accuracy = (correctAnswers / totalQuestions) * 100;
 
     // Call ML Model
-    const mlResponse = await axios.post('http://127.0.0.1:8000/analyze', {
+    const mlResponse = await axios.post('https://learnsense-mlmodel.onrender.com/analyze', {
       score,
       attempts,
       timeTaken,
